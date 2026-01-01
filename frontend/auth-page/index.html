@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Login / Register</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="auth-card">
+            <div class="header">
+                <img src="../src/assets/spotify_logo.png" alt="Spotify Logo" class="logo">
+                <h1 id="title">Welcome back</h1>
+            </div>
+
+            <form id="authForm" class="form" onsubmit="return false;">
+                <input type="hidden" id="csrf_token" name="csrfmiddlewaretoken" value="">
+                <div id="nameField" class="form-group" style="display: none;">
+                    <label for="name" class="label">Display name</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        placeholder="Nameee"
+                        class="input"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="label">Email</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="you@example.com"
+                        class="input"
+                        required
+                    >
+                </div>
+                
+
+                <div class="form-group">
+                    <label for="password" class="label">Password</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        placeholder="********"
+                        class="input"
+                        required
+                    >
+                </div>
+
+                <button type="button" class="submit-btn" id="submitBtn">Log in</button>
+            </form>
+
+            <p id="message" class="message"></p>
+
+            <div class="footer">
+                <p>
+                    <span id="footerText">Don't have an account?</span>
+                    <button type="button" id="toggleMode" class="link-btn">Sign up</button>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
